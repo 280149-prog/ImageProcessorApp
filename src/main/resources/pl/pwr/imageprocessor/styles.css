@@ -1,0 +1,86 @@
+.root-pane {
+    -fx-background-color: #f5f5f5;
+    -fx-font-family: "System";
+}
+
+.header {
+    -fx-background-color: #1a237e;
+    -fx-padding: 12 20 12 20;
+}
+
+.app-title {
+    -fx-font-size: 20;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.header-sub {
+    -fx-font-size: 13;
+    -fx-text-fill: #9fa8da;
+}
+
+.center-content {
+    -fx-padding: 20;
+}
+
+.welcome-text {
+    -fx-font-size: 16;
+    -fx-text-fill: #333;
+}
+
+.btn-primary {
+    -fx-background-color: #1a237e;
+    -fx-text-fill: white;
+    -fx-padding: 8 16;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+
+.btn-primary:hover {
+    -fx-background-color: #283593;
+}
+
+.btn-secondary {
+    -fx-background-color: #455a64;
+    -fx-text-fill: white;
+    -fx-padding: 8 16;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+
+.image-panel {
+    -fx-background-color: white;
+    -fx-padding: 12;
+    -fx-background-radius: 8;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 6, 0, 0, 2);
+}
+
+.panel-label {
+    -fx-font-size: 13;
+    -fx-font-weight: bold;
+    -fx-text-fill: #555;
+    -fx-padding: 0 0 8 0;
+}
+
+.image-container {
+    -fx-background-color: #eceff1;
+    -fx-background-radius: 4;
+    -fx-min-height: 350;
+}
+
+.placeholder-text {
+    -fx-text-fill: #aaa;
+    -fx-font-size: 13;
+}
+
+.footer {
+    -fx-background-color: #eceff1;
+    -fx-padding: 10;
+    -fx-border-color: #ddd;
+    -fx-border-width: 1 0 0 0;
+}
+
+.footer-text {
+    -fx-font-size: 12;
+    -fx-text-fill: #777;
+}

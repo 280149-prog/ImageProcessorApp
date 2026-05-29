@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.geometry.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="pl.pwr.imageprocessor.controller.MainController"
+            styleClass="root-pane">
+
+    <top>
+        <VBox styleClass="header">
+            <HBox alignment="CENTER_LEFT" spacing="12">
+                <ImageView fitHeight="60" fitWidth="160" preserveRatio="true">
+                    <image>
+                        <Image url="@logo2.png"/>
+                    </image>
+                </ImageView>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Label text="Image Processor" styleClass="app-title"/>
+            </HBox>
+        </VBox>
+    </top>
+
+    <center>
+        <VBox spacing="16" styleClass="center-content">
+
+            <Label text="Witaj w aplikacji do obróbki obrazów!"
+                   styleClass="welcome-text"/>
+
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Button fx:id="btnLoad" text=" Wczytaj obraz"
+                        onAction="#onLoadImage" styleClass="btn-primary"/>
+                <Button fx:id="btnScale" text="⤢ Skaluj"
+                        onAction="#onScale" disable="true"
+                        styleClass="btn-secondary"/>
+                <Button fx:id="btnRotateLeft" text="↺" onAction="#onRotateLeft"
+                        disable="true" styleClass="btn-secondary"/>
+                <Button fx:id="btnRotateRight" text="↻" onAction="#onRotateRight"
+                        disable="true" styleClass="btn-secondary"/>
+                <ComboBox fx:id="operationCombo"
+                          promptText="-- Wybierz operację --"
+                          prefWidth="220" disable="true"/>
+                <Button fx:id="btnExecute" text="▶ Wykonaj"
+                        onAction="#onExecute" disable="true"
+                        styleClass="btn-secondary"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button fx:id="btnSave" text=" Zapisz obraz"
+                        onAction="#onSave" disable="true"
+                        styleClass="btn-primary"/>
+            </HBox>
+
+            <HBox spacing="16" VBox.vgrow="ALWAYS">
+                <VBox styleClass="image-panel" HBox.hgrow="ALWAYS">
+                    <Label text="Obraz oryginalny" styleClass="panel-label"/>
+                    <StackPane VBox.vgrow="ALWAYS" styleClass="image-container">
+                        <ImageView fx:id="originalImageView"
+                                   preserveRatio="true" fitWidth="420" fitHeight="400"/>
+                        <Label fx:id="noImageLabel"
+                               text="Brak wczytanego obrazu"
+                               styleClass="placeholder-text"/>
+                    </StackPane>
+                </VBox>
+                <VBox styleClass="image-panel" HBox.hgrow="ALWAYS">
+                    <Label text="Obraz po obróbce" styleClass="panel-label"/>
+                    <StackPane VBox.vgrow="ALWAYS" styleClass="image-container">
+                        <ImageView fx:id="processedImageView"
+                                   preserveRatio="true" fitWidth="420" fitHeight="400"/>
+                        <Label fx:id="noProcessedLabel"
+                               text="Brak przetworzonego obrazu"
+                               styleClass="placeholder-text"/>
+                    </StackPane>
+                </VBox>
+            </HBox>
+        </VBox>
+    </center>
+
+    <bottom>
+        <HBox styleClass="footer" alignment="CENTER">
+            <Label text="Autor: Patryk Pochopin  |  Nr indeksu: 280149  |  Politechnika Wrocławska 2025"
+                   styleClass="footer-text"/>
+        </HBox>
+    </bottom>
+
+</BorderPane>
